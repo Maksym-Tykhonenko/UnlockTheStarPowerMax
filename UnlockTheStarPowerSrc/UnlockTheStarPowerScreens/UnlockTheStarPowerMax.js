@@ -337,6 +337,12 @@ const UnlockTheStarPowerMax = ({ navigation, route }) => {
       });
 
       return false;
+    } else if (url.includes('be.kbc.mbbpsd2paymentinitiation://start')) {
+      Linking.openURL(url).catch(err => {
+        //console.error(err);
+      });
+
+      return false;
     } else if (url.includes('rbcmobile://')) {
       Linking.openURL(url).catch(err => {
         //console.error(err);
