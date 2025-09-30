@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "UnlockTheStarPowerSrc/UnlockTheStarPowerAssets/UnlockTheStarPowerFonts/Montserrat-Bold.ttf",
+      "sha1": "c7d907722af4fb845ab97d515bb414f29651f000"
+    },
+    {
+      "path": "UnlockTheStarPowerSrc/UnlockTheStarPowerAssets/UnlockTheStarPowerFonts/Montserrat-Medium.ttf",
+      "sha1": "4656e40419da86a5fec473ea8e7fc0efef183f05"
+    },
+    {
+      "path": "UnlockTheStarPowerSrc/UnlockTheStarPowerAssets/UnlockTheStarPowerFonts/Montserrat-Regular.ttf",
+      "sha1": "1c8119b38eef1914a4fbd9f6cfdedf198445ab97"
+    },
+    {
+      "path": "UnlockTheStarPowerSrc/UnlockTheStarPowerAssets/UnlockTheStarPowerFonts/SFProText-Medium.ttf",
+      "sha1": "3b8df618cd23e83843b16a8a32de1ddc9de44df4"
+    },
+    {
+      "path": "UnlockTheStarPowerSrc/UnlockTheStarPowerAssets/UnlockTheStarPowerFonts/SFProText-Semibold.ttf",
+      "sha1": "9560ae412d73c7c9af72333db50464b4e597b0f9"
+    }
+  ]
+}
